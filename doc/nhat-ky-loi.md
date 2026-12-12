@@ -10,14 +10,14 @@
 
 ## 5 ban RTL cua giang vien
 
-| Ban | Smoke test (make bug N=..) | tb_mul16 (make bug N=.. TB_TOP=tb_mul16) |
+| Ban | Smoke test (make bug N=..)     | tb_mul16 (make bug N=.. TB_TOP=tb_mul16) |
 |-----|--------------------------------|------------------------------------------|
-| 1   |                                |                                          |
-| 2   |                                |                                          |
-| 3   |                                |                                          |
-| 4   |                                |                                          |
-| 5   |                                |                                          |
-
+| 1   | PASS                           |                                          |
+| 2   | PASS                           |                                          |
+| 3   | FAIL                           |                                          |
+| 4   | FAIL                           |                                          |
+| 5   | PASS                           |                                          |
+Smoke test luôn để resp_ready = 1 và chỉ gửi yêu cầu mới sau khi nhận xong kết quả trước, nên không thử lúc bên nhận chưa sẵn sàng hoặc khi nhiều yêu cầu đang chờ/xử lý chồng lấn.
 ## Ban 1
 
 - Dong LOI dau tien:
